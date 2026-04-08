@@ -4,3 +4,4 @@ node_modules/
 dist/
 *.js.map
 bun.lockb
+bun.lock

@@ -39,6 +39,25 @@ Goal: learn AI agent architecture AND produce a sellable tutorial product.
 - Code is idiomatic Bun/TypeScript — no unnecessary abstractions
 - Comments only where logic is non-obvious
 
+## Lesson Structure: Always Document the Setup
+Every lesson must include a "What's Already Set Up" section near the top that:
+- Lists everything pre-configured in the starter branch (dependencies, tsconfig, folder structure, etc.)
+- Briefly explains WHY each choice was made (e.g. "we use Bun over Node because...")
+- Provides reference links for students who want to go deeper
+- Makes it clear what students are expected to build vs. what's already done for them
+
+This principle exists because senior students can handle learning independently, but they should
+never be left wondering "why is this here?" or "where do I learn more about this?"
+
+Example format for a lesson's setup section:
+```
+## What's Already Set Up in `week1/start`
+- **Bun project** (`package.json`) — [Bun docs](https://bun.sh/docs) if you're new to it
+- **TypeScript** (`tsconfig.json`, strict mode) — we use strict because...
+- **@anthropic-ai/sdk** installed — [SDK docs](https://...)
+- **`src/index.ts`** — entry point with stubs and TODO comments marking what you need to build
+```
+
 ## Working With Claude
 - Read PROGRESS.md at the start of each session to resume context
 - Update PROGRESS.md at the end of each session
